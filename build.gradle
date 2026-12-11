@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' version '9.4.1' }
+android {
+  namespace = 'app.ur'
+  compileSdk = 35
+  defaultConfig { applicationId = 'app.ur'; minSdk = 29; targetSdk = 34; versionCode = 1; versionName = '1.0' }
+}
